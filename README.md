@@ -1,3 +1,17 @@
+
+
+https://github.com/user-attachments/assets/78a5c428-2d60-45fe-b6ee-07381f24741b
+
+
+
+
+
+
+
+
+
+
+
 # Sound Bloom
 
 A small sound-reactive visual made with **C++ and openFrameworks**.
